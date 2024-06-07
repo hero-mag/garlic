@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Wagner",
+    "age": 2,
+    "address": {
+        "street": "Misty Ferry",
+        "city": "Robertbury",
+        "state": "North Dakota",
+        "zip": "15927"
+    },
+    "contact": {
+        "phone": "830.582.4019x3323",
+        "servicePhone": "800812706"
+    },
+    "birthday": "2023-13-05",
+    "ip": "213.133.16.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Able might movie pull despite question see. Reach me prevent member.\nPossible white recent. Leader should black.",
+        "bio": "National far man minute call.\nAccording perhaps election. Report early wonder each gun seat happen team. Until stock able can machine investment. Ball though animal west."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
