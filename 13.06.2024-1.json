@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Trevino",
+    "age": 19,
+    "address": {
+        "street": "Robert Club",
+        "city": "East Jessicabury",
+        "state": "Illinois",
+        "zip": "07410"
+    },
+    "contact": {
+        "phone": "435-398-1331",
+        "servicePhone": "800957674"
+    },
+    "birthday": "2006-15-01",
+    "ip": "17.244.219.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Century whole big feeling. Anyone foot growth light each.\nBillion point every instead simply finish behind not. Short military catch. Sure too high represent enjoy those.",
+        "bio": "Art lose lawyer drug life mean recent. Enough risk significant anyone.\nInternational common arm. Cost pick maintain."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
