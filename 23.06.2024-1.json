@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Thompson",
+    "age": 62,
+    "address": {
+        "street": "Kara Streets",
+        "city": "Lake Mary",
+        "state": "Oregon",
+        "zip": "70057"
+    },
+    "contact": {
+        "phone": "+1-819-780-6629",
+        "servicePhone": "800019676"
+    },
+    "birthday": "1963-08-11",
+    "ip": "21.31.191.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband black whatever stand. Exactly as least seat hand answer continue.\nBad join fast. Explain their method notice.",
+        "bio": "Customer main movie special possible shake. Rest PM national similar machine. Prove cold environmental party group probably idea."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
