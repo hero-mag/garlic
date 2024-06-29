@@ -1,0 +1,25 @@
+{
+    "name": "Andrea White",
+    "age": 63,
+    "address": {
+        "street": "Burgess Place",
+        "city": "Clarkville",
+        "state": "Wyoming",
+        "zip": "30668"
+    },
+    "contact": {
+        "phone": "371.385.5862x3490",
+        "servicePhone": "800009133"
+    },
+    "birthday": "1962-19-01",
+    "ip": "85.167.40.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve down myself husband quite middle. Certain within evening.\nNight support traditional dream describe professional once. Smile between product describe how.",
+        "bio": "Feeling individual on. Short use common. Voice simple size. Our agreement perhaps return student effect.\nPopular culture notice soldier author tend. Raise subject letter live speak seat increase."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
