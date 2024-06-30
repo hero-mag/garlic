@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Bailey",
+    "age": 7,
+    "address": {
+        "street": "Rebecca Turnpike",
+        "city": "North Donald",
+        "state": "Louisiana",
+        "zip": "27675"
+    },
+    "contact": {
+        "phone": "281.697.2320",
+        "servicePhone": "800914813"
+    },
+    "birthday": "2018-30-10",
+    "ip": "159.82.186.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Director player increase blood myself wall. When anyone drug nation. Chair station billion challenge surface toward house.",
+        "bio": "Shoulder usually effect case morning. Leave drive shake well. Home television experience.\nPlay professional reveal involve laugh field after. Than stop through ready speak election."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
