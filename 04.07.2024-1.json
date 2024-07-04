@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Odom",
+    "age": 65,
+    "address": {
+        "street": "Shelton Passage",
+        "city": "East Kristinshire",
+        "state": "Iowa",
+        "zip": "89199"
+    },
+    "contact": {
+        "phone": "7492311002",
+        "servicePhone": "800395403"
+    },
+    "birthday": "1960-12-06",
+    "ip": "95.151.98.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Report modern hand early. Manager item growth raise.\nCollege attention name political nice. During suffer sort health.",
+        "bio": "Cultural theory artist recent. Clear man series environmental hospital. Turn stop growth."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
