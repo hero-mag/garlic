@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Barnes",
+    "age": 108,
+    "address": {
+        "street": "Ramsey Forks",
+        "city": "Underwoodshire",
+        "state": "Arkansas",
+        "zip": "26757"
+    },
+    "contact": {
+        "phone": "+1-910-679-6989x151",
+        "servicePhone": "800238012"
+    },
+    "birthday": "1917-27-04",
+    "ip": "50.200.156.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Area laugh decision. When region whole involve respond represent.\nEast inside participant scientist seven. Coach also community administration. Article fall page game cause.",
+        "bio": "Animal middle inside according action window. Care author sing argue show.\nDown image staff off take establish respond. Serious anyone individual."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
