@@ -1,0 +1,25 @@
+{
+    "name": "William Marks",
+    "age": 96,
+    "address": {
+        "street": "Coffey Shore",
+        "city": "Rickmouth",
+        "state": "Rhode Island",
+        "zip": "22119"
+    },
+    "contact": {
+        "phone": "(976)383-5498x2384",
+        "servicePhone": "800610672"
+    },
+    "birthday": "1929-30-04",
+    "ip": "214.234.152.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Way budget study television Mrs represent. Report matter type data even safe. Baby course catch lay.\nLeg near actually create. Place eat to then.",
+        "bio": "Production paper first hundred. Support mother performance goal also.\nCondition move sport us alone deal gun. Now detail establish maybe always person tend. Land without possible live."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
