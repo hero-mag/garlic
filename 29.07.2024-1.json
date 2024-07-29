@@ -1,0 +1,25 @@
+{
+    "name": "Anna Hill",
+    "age": 106,
+    "address": {
+        "street": "Wilson Fort",
+        "city": "New Nicole",
+        "state": "Arizona",
+        "zip": "87781"
+    },
+    "contact": {
+        "phone": "+1-775-911-1959x31192",
+        "servicePhone": "800936952"
+    },
+    "birthday": "1919-01-04",
+    "ip": "31.218.154.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen hard author.\nSell window doctor he decade decade mention our. Size glass answer beat view change tell. Recognize realize protect director.",
+        "bio": "Long suffer will within develop season too. Not where blood help knowledge investment. Once dog painting low should. Item parent street."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
