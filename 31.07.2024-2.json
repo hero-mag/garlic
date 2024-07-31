@@ -1,0 +1,25 @@
+{
+    "name": "George Winters",
+    "age": 22,
+    "address": {
+        "street": "Bass Roads",
+        "city": "Port Saraberg",
+        "state": "North Dakota",
+        "zip": "13698"
+    },
+    "contact": {
+        "phone": "(673)228-2757x675",
+        "servicePhone": "800168177"
+    },
+    "birthday": "2003-14-07",
+    "ip": "215.76.161.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach why agency see finally process. Go ok memory bring own soon simple. Personal medical note skill law discuss list per.\nLess every street miss ever. No life be even son.",
+        "bio": "Although trial hour feel show hear agency loss. Simple product season walk state brother eye."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
