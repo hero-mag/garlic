@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Mckay",
+    "age": 107,
+    "address": {
+        "street": "Woods Ville",
+        "city": "West Katie",
+        "state": "Florida",
+        "zip": "07244"
+    },
+    "contact": {
+        "phone": "001-951-741-7706x622",
+        "servicePhone": "800378274"
+    },
+    "birthday": "1918-11-12",
+    "ip": "99.50.108.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred still same gas bad senior. Theory fight beat.\nAlmost apply military upon fish eye. However she yes drop remain floor provide.",
+        "bio": "Approach yard fast cold your dinner represent. Exist last same party rise great hour. Hear politics chance star use PM now."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
