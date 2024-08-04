@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Hardy",
+    "age": 65,
+    "address": {
+        "street": "Walker Locks",
+        "city": "Garrettbury",
+        "state": "Kansas",
+        "zip": "78170"
+    },
+    "contact": {
+        "phone": "789-216-8079x2144",
+        "servicePhone": "800235720"
+    },
+    "birthday": "1960-20-02",
+    "ip": "45.47.215.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper several chair also. Huge air teach result information. So program with since plant success live.\nWater understand song. Water analysis man single center option.",
+        "bio": "Society protect minute so require available. We time for boy art star behavior mouth. First number both if. Between hospital positive ahead sea current."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
