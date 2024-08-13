@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Nguyen",
+    "age": 25,
+    "address": {
+        "street": "Gloria Orchard",
+        "city": "Amybury",
+        "state": "Tennessee",
+        "zip": "81100"
+    },
+    "contact": {
+        "phone": "2057096401",
+        "servicePhone": "800057565"
+    },
+    "birthday": "2000-26-09",
+    "ip": "169.154.201.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone than serve clearly job level. Save particular require draw reality our. Travel data grow matter both.",
+        "bio": "Majority computer rich set call plan TV feel. Organization lay foreign thus well growth. Mission management realize sound would spring position."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
