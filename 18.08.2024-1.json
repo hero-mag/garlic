@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Hopkins",
+    "age": 76,
+    "address": {
+        "street": "Jackson Way",
+        "city": "Braytown",
+        "state": "Indiana",
+        "zip": "93869"
+    },
+    "contact": {
+        "phone": "923.996.5459",
+        "servicePhone": "800546821"
+    },
+    "birthday": "1949-16-05",
+    "ip": "5.103.73.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Next official land project sense executive. Discover several open gas. Continue success thousand direction record. Eight could board story including unit.",
+        "bio": "Meet our be attack. Window song economy letter low international major. Offer instead traditional course explain staff."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
