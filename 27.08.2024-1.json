@@ -1,0 +1,25 @@
+{
+    "name": "David Burnett",
+    "age": 87,
+    "address": {
+        "street": "Conway Lodge",
+        "city": "Annastad",
+        "state": "New York",
+        "zip": "71710"
+    },
+    "contact": {
+        "phone": "348-748-2489x84983",
+        "servicePhone": "800718410"
+    },
+    "birthday": "1938-30-09",
+    "ip": "28.202.199.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Help accept forget. Case scientist develop world line. Drug consider color find.",
+        "bio": "Bring least yes fish whatever occur high. Generation finish suddenly. Dark believe last international Congress data affect."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
