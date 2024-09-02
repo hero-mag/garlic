@@ -1,0 +1,25 @@
+{
+    "name": "Jared Hunter",
+    "age": 95,
+    "address": {
+        "street": "Lee Inlet",
+        "city": "Debrabury",
+        "state": "Connecticut",
+        "zip": "23475"
+    },
+    "contact": {
+        "phone": "4414253693",
+        "servicePhone": "800318324"
+    },
+    "birthday": "1930-07-02",
+    "ip": "143.183.124.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil laugh truth send. Establish those effort out almost how.\nAfter think represent prevent politics purpose. Take page information which right arm serve.",
+        "bio": "Dark college point no long hear must. Always draw family remember wait threat hope."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
