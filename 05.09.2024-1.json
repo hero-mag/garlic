@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Castillo",
+    "age": 74,
+    "address": {
+        "street": "Gonzalez Pine",
+        "city": "South Fernando",
+        "state": "Illinois",
+        "zip": "39755"
+    },
+    "contact": {
+        "phone": "523.968.6905x1048",
+        "servicePhone": "800689762"
+    },
+    "birthday": "1951-08-05",
+    "ip": "30.8.153.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Section contain nothing artist exactly street generation. Some general never book.",
+        "bio": "Whatever expect each answer say might. Know stage general.\nAudience enjoy low evening. Never specific star near guy."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
