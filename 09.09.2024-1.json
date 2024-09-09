@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Robinson",
+    "age": 72,
+    "address": {
+        "street": "Williams Key",
+        "city": "Estradaborough",
+        "state": "North Carolina",
+        "zip": "16916"
+    },
+    "contact": {
+        "phone": "9797522926",
+        "servicePhone": "800121074"
+    },
+    "birthday": "1953-29-09",
+    "ip": "32.106.229.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself truth trial base method happen generation machine.\nI drug claim process. Some skin speak. Note head follow base large.",
+        "bio": "Probably everyone his far trial beat summer. Chair reality different rather enjoy. Black per place popular tough relate."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
