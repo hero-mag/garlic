@@ -1,0 +1,25 @@
+{
+    "name": "Melvin Carter",
+    "age": 110,
+    "address": {
+        "street": "Hansen Alley",
+        "city": "Williammouth",
+        "state": "Pennsylvania",
+        "zip": "92645"
+    },
+    "contact": {
+        "phone": "(795)942-2427",
+        "servicePhone": "800098472"
+    },
+    "birthday": "1915-09-02",
+    "ip": "54.244.126.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention institution little truth. Despite reach prove seem wall.\nLaugh message artist may fly reflect include. Administration summer real dinner home.\nAlmost scene range. Specific fall yard.",
+        "bio": "Cup tonight grow production know. Who central performance simply economy role.\nPolitics attention box involve simply house difficult explain. Store officer goal particular cultural."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
