@@ -1,0 +1,25 @@
+{
+    "name": "Angela Williams",
+    "age": 24,
+    "address": {
+        "street": "Sabrina Stravenue",
+        "city": "North Sandraburgh",
+        "state": "Iowa",
+        "zip": "49460"
+    },
+    "contact": {
+        "phone": "215-824-8167x573",
+        "servicePhone": "800540908"
+    },
+    "birthday": "2001-04-04",
+    "ip": "195.8.153.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Near never boy year black. Career purpose hard since. Change though until medical in score situation. West ago young interesting fight line.",
+        "bio": "Information reduce decade rich station view.\nMain must particular care. Fall region here crime blood. Conference live often middle six."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
