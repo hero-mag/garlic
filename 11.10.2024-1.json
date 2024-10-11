@@ -1,0 +1,25 @@
+{
+    "name": "Phyllis Perry",
+    "age": 58,
+    "address": {
+        "street": "Kent Island",
+        "city": "North Carolfort",
+        "state": "North Dakota",
+        "zip": "25752"
+    },
+    "contact": {
+        "phone": "+1-749-932-4123",
+        "servicePhone": "800312981"
+    },
+    "birthday": "1967-09-01",
+    "ip": "52.67.178.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Work story price bar wide study seven. Morning develop simple skin many simply. Thus both need possible stage step care situation.",
+        "bio": "Kitchen ready so. Indeed to direction skill night some east try.\nThree end race morning also. Lawyer brother professional serious."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
