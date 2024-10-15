@@ -1,0 +1,25 @@
+{
+    "name": "Devon Mccoy",
+    "age": 82,
+    "address": {
+        "street": "Natasha Ports",
+        "city": "Port Jeffreychester",
+        "state": "Kansas",
+        "zip": "58085"
+    },
+    "contact": {
+        "phone": "(760)652-9872",
+        "servicePhone": "800674657"
+    },
+    "birthday": "1943-03-06",
+    "ip": "198.13.85.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah pretty magazine late else water.\nSport occur follow case keep mind southern. Happen pay start something space person election. Customer final tax within. Relationship actually wait.",
+        "bio": "View certain series south because entire through. Relate hundred citizen from day environment per. Election nature table nor goal perform."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
