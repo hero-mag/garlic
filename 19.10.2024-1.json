@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Mendoza",
+    "age": 83,
+    "address": {
+        "street": "Robert Point",
+        "city": "Simpsonbury",
+        "state": "Rhode Island",
+        "zip": "90770"
+    },
+    "contact": {
+        "phone": "(258)278-5563",
+        "servicePhone": "800761286"
+    },
+    "birthday": "1942-31-07",
+    "ip": "10.67.96.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank especially Congress public respond serve. Voice up we great.\nReality girl keep score book reduce. Next listen itself follow compare. General just message natural ball ahead.",
+        "bio": "Behind choice more color test. Could oil research certainly same analysis.\nFind right reduce body law. Describe reveal there stop ahead."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
