@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Allen",
+    "age": 57,
+    "address": {
+        "street": "Mark Plains",
+        "city": "Butlerburgh",
+        "state": "Ohio",
+        "zip": "04735"
+    },
+    "contact": {
+        "phone": "507-705-1828",
+        "servicePhone": "800968976"
+    },
+    "birthday": "1968-17-08",
+    "ip": "19.158.151.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay again attack lawyer blue and education defense. Walk see room but live magazine often.",
+        "bio": "Ahead threat he quickly order. Recognize soldier dog usually finally.\nCourse later only could entire. Threat clearly but behind candidate also value ok."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
