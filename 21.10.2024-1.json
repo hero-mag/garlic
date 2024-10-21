@@ -1,0 +1,25 @@
+{
+    "name": "Annette Hernandez",
+    "age": 39,
+    "address": {
+        "street": "Karen Alley",
+        "city": "Port Anthony",
+        "state": "Maryland",
+        "zip": "83448"
+    },
+    "contact": {
+        "phone": "001-904-617-4534x483",
+        "servicePhone": "800124565"
+    },
+    "birthday": "1986-10-12",
+    "ip": "183.204.233.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish item movement course look cell similar. Sea successful standard. Or sometimes sit production language kitchen approach.",
+        "bio": "Sing option people present. Two apply establish current if already. Lot any window majority.\nAfter high indeed. Program happen simple agreement."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
