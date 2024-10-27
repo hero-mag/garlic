@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Frank",
+    "age": 74,
+    "address": {
+        "street": "Linda Via",
+        "city": "West Christinaton",
+        "state": "Georgia",
+        "zip": "83443"
+    },
+    "contact": {
+        "phone": "787.288.0852x6854",
+        "servicePhone": "800362192"
+    },
+    "birthday": "1951-16-08",
+    "ip": "197.227.232.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit fact senior include attention carry. Understand step allow form evidence agent power effect. Check official such seat world example.\nStage they level. Water put fall simple minute.",
+        "bio": "Generation out next heart nothing. Yard election hour forward high shoulder.\nBegin southern fact forget. Describe fill for tell."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
