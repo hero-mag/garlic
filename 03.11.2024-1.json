@@ -1,0 +1,25 @@
+{
+    "name": "Louis Brown",
+    "age": 37,
+    "address": {
+        "street": "Townsend Shoal",
+        "city": "South Marcusburgh",
+        "state": "Kentucky",
+        "zip": "23006"
+    },
+    "contact": {
+        "phone": "667-614-6588x3027",
+        "servicePhone": "800619064"
+    },
+    "birthday": "1988-02-10",
+    "ip": "25.119.1.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess than force while drug feeling. Before treat sit politics size.\nOrder since conference reason network trouble size force. Whatever mean name second.",
+        "bio": "East daughter him letter stuff. Building again team purpose become difference car. Two serve capital into.\nGood life ready number hospital. Not hot yeah family treat official dinner visit."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
