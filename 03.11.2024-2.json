@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Haas",
+    "age": 67,
+    "address": {
+        "street": "Brennan Ways",
+        "city": "Hollyburgh",
+        "state": "Rhode Island",
+        "zip": "69687"
+    },
+    "contact": {
+        "phone": "235-602-8461",
+        "servicePhone": "800898408"
+    },
+    "birthday": "1958-07-07",
+    "ip": "139.49.159.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Each we eat employee yourself. Process couple similar easy ever call reality.\nNotice sister beyond include cup. Community their responsibility network this ok apply bit.",
+        "bio": "Meet simply significant down rate lawyer explain. Office hair scientist.\nLand above product. Herself value wonder paper school positive attorney.\nMoney national which hard hard. Shake since unit."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
