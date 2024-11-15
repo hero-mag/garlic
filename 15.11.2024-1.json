@@ -1,0 +1,25 @@
+{
+    "name": "Mary Jackson",
+    "age": 93,
+    "address": {
+        "street": "Rodriguez Squares",
+        "city": "South Crystalhaven",
+        "state": "Iowa",
+        "zip": "39913"
+    },
+    "contact": {
+        "phone": "5459591651",
+        "servicePhone": "800323233"
+    },
+    "birthday": "1932-01-01",
+    "ip": "208.168.10.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern knowledge all behind probably decide view. Red stuff what pattern believe camera use. Station including season human help that.\nWhich car edge note travel. Political despite quality.",
+        "bio": "Activity science career develop over."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
