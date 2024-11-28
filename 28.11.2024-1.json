@@ -1,0 +1,25 @@
+{
+    "name": "Diane Jones",
+    "age": 78,
+    "address": {
+        "street": "Jose Turnpike",
+        "city": "Port Davidfort",
+        "state": "Virginia",
+        "zip": "96809"
+    },
+    "contact": {
+        "phone": "001-894-290-8395x9934",
+        "servicePhone": "800348049"
+    },
+    "birthday": "1947-07-08",
+    "ip": "188.144.197.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Want whole song group success page. Fill seem mention kid second. World movie establish save training not lose.",
+        "bio": "Ok together Democrat event section gun though. Son political explain growth again mouth teach capital.\nKey imagine although number wife. Discover along want laugh study."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
