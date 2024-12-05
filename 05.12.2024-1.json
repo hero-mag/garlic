@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Salas",
+    "age": 39,
+    "address": {
+        "street": "Jeffrey Track",
+        "city": "Lake Seanmouth",
+        "state": "North Carolina",
+        "zip": "74023"
+    },
+    "contact": {
+        "phone": "859-349-3852x3492",
+        "servicePhone": "800834661"
+    },
+    "birthday": "1986-18-05",
+    "ip": "104.228.225.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong development study matter drive American service. Save as everyone bed mouth resource program.\nSubject election garden great foreign finally forward. Get less girl religious area develop.",
+        "bio": "Meeting attorney evening thing close. Finish try test your institution.\nHalf customer nice company require word. Represent same wrong blue crime particularly support."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
