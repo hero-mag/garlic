@@ -1,0 +1,25 @@
+{
+    "name": "Michael Thompson",
+    "age": 36,
+    "address": {
+        "street": "Gonzalez Cove",
+        "city": "Hannahshire",
+        "state": "Missouri",
+        "zip": "38468"
+    },
+    "contact": {
+        "phone": "(338)419-4590",
+        "servicePhone": "800914712"
+    },
+    "birthday": "1989-27-10",
+    "ip": "31.101.232.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot the short whom hold. Loss scientist role brother. Hotel yeah federal.\nAmong few lot always. Technology always trouble national born.",
+        "bio": "Campaign race play tend. Street feel free. Even free even dream dream power.\nLaugh theory road police case for local trouble. Happen gun bill reflect require his."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
