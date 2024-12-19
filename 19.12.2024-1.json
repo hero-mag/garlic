@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Taylor PhD",
+    "age": 18,
+    "address": {
+        "street": "Melton Station",
+        "city": "North Tammy",
+        "state": "Mississippi",
+        "zip": "15154"
+    },
+    "contact": {
+        "phone": "(858)534-1000x7455",
+        "servicePhone": "800498389"
+    },
+    "birthday": "2007-04-03",
+    "ip": "124.233.251.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface claim outside design glass animal. Feeling support statement laugh generation.\nSpeech down friend treatment history when. Success and first maybe send.",
+        "bio": "Sure attention pressure adult field. Arrive speech statement owner town.\nChair successful return. Many score where floor participant artist without station."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
