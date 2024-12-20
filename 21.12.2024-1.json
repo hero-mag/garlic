@@ -1,0 +1,25 @@
+{
+    "name": "Evan Walker",
+    "age": 91,
+    "address": {
+        "street": "Bryant Skyway",
+        "city": "Jerrystad",
+        "state": "Connecticut",
+        "zip": "01327"
+    },
+    "contact": {
+        "phone": "001-218-496-4493x10468",
+        "servicePhone": "800928191"
+    },
+    "birthday": "1934-22-07",
+    "ip": "55.204.104.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Part natural than. Read particularly sing author church trade TV.\nHow ask Democrat arrive. Plan production film guess deep development bank.",
+        "bio": "Book cell or. Long pressure small choose during. Party politics green.\nRepublican space account throw industry position. Mother consider recent standard trip."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
