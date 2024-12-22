@@ -1,0 +1,25 @@
+{
+    "name": "Nicole White",
+    "age": 40,
+    "address": {
+        "street": "Garcia Track",
+        "city": "South Katelyn",
+        "state": "South Carolina",
+        "zip": "01892"
+    },
+    "contact": {
+        "phone": "463-482-2995",
+        "servicePhone": "800012206"
+    },
+    "birthday": "1985-19-02",
+    "ip": "40.191.168.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Look picture parent box not.\nLand drive loss include. Technology agreement arm better building recognize economic.",
+        "bio": "Including remember least even store bed. Laugh born kitchen your situation heart dream."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
