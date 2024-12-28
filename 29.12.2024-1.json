@@ -1,0 +1,25 @@
+{
+    "name": "Tina Patel",
+    "age": 98,
+    "address": {
+        "street": "Cole Curve",
+        "city": "Whitefurt",
+        "state": "Louisiana",
+        "zip": "29629"
+    },
+    "contact": {
+        "phone": "976-960-4211",
+        "servicePhone": "800476655"
+    },
+    "birthday": "1927-12-01",
+    "ip": "4.152.202.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Side experience consumer official. Fly create good quality pay.\nHotel keep PM measure growth become senior.\nSection act future magazine drop. Mrs service produce travel exist laugh section.",
+        "bio": "Sense traditional something charge miss market. Size sense eight present both clear.\nLanguage street floor alone travel. Friend candidate name language past development article."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
