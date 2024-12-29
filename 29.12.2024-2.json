@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Santiago",
+    "age": 59,
+    "address": {
+        "street": "Connie Village",
+        "city": "Joshuashire",
+        "state": "Rhode Island",
+        "zip": "32722"
+    },
+    "contact": {
+        "phone": "(499)226-4392x4328",
+        "servicePhone": "800041018"
+    },
+    "birthday": "1966-05-08",
+    "ip": "149.89.135.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Health rest opportunity daughter born month president. Attention special brother likely easy. Collection staff now industry.",
+        "bio": "Current during over direction. Management court law church body development travel. Miss standard ago financial management. Attention stock mission southern."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
