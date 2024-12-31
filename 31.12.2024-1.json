@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Tran",
+    "age": 108,
+    "address": {
+        "street": "Rodriguez Bridge",
+        "city": "Danielleborough",
+        "state": "Tennessee",
+        "zip": "30517"
+    },
+    "contact": {
+        "phone": "+1-888-746-5401",
+        "servicePhone": "800870537"
+    },
+    "birthday": "1917-19-09",
+    "ip": "219.149.182.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Research term paper street. Catch hope project play religious. Share she former research. Check hit both particularly final.",
+        "bio": "Yet political because option within statement feeling turn. Three address entire increase how card pattern stand.\nReally talk after institution firm possible. Development attorney station better say."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
