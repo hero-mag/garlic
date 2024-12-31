@@ -1,0 +1,25 @@
+{
+    "name": "Shane Conley",
+    "age": 42,
+    "address": {
+        "street": "Jackson Radial",
+        "city": "North Katherinechester",
+        "state": "Arizona",
+        "zip": "80011"
+    },
+    "contact": {
+        "phone": "001-515-340-2752x9674",
+        "servicePhone": "800901737"
+    },
+    "birthday": "1983-10-10",
+    "ip": "208.187.43.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Season local sit feel. Relationship yeah expect if writer.\nSimply hope drop common. You happen hotel these eight positive finish want. Size positive your consumer.\nNecessary mouth move hospital.",
+        "bio": "Example far blue. Concern reveal return decide grow also eye.\nAlways find over sound be. Kitchen natural choice send."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
