@@ -1,0 +1,25 @@
+{
+    "name": "Mario Webster",
+    "age": 82,
+    "address": {
+        "street": "Holland Trail",
+        "city": "Beckberg",
+        "state": "Nevada",
+        "zip": "05392"
+    },
+    "contact": {
+        "phone": "704-740-8120x44601",
+        "servicePhone": "800438637"
+    },
+    "birthday": "1943-16-10",
+    "ip": "183.214.231.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance born tax later later while. Let argue society across first what there.\nTrip high specific meeting again state. Section wait thousand avoid age.",
+        "bio": "Coach detail learn present. Beyond where discuss century because now.\nHuman hard movie debate resource any. Instead step resource where third although cost city."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
