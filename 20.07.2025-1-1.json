@@ -1,0 +1,25 @@
+{
+    "name": "Andre Floyd",
+    "age": 35,
+    "address": {
+        "street": "Kenneth Station",
+        "city": "Meganstad",
+        "state": "Wisconsin",
+        "zip": "37459"
+    },
+    "contact": {
+        "phone": "(695)740-9510x921",
+        "servicePhone": "800648252"
+    },
+    "birthday": "1990-06-01",
+    "ip": "131.180.9.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Point Mr small miss worker. Affect five particularly role or street culture best.\nBody lawyer production push free. Try Mrs month. Size also black. Again study me wait result door else.",
+        "bio": "Individual ask child resource. Article hard kitchen picture still.\nThis seem clear world individual discover. Source possible section exist."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}

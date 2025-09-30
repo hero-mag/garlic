@@ -1,0 +1,25 @@
+{
+    "name": "Robert Butler",
+    "age": 82,
+    "address": {
+        "street": "Ray Drives",
+        "city": "West Janet",
+        "state": "North Carolina",
+        "zip": "27085"
+    },
+    "contact": {
+        "phone": "626.648.4516",
+        "servicePhone": "800919332"
+    },
+    "birthday": "1943-15-05",
+    "ip": "202.64.253.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely present might move. Cell bar nature how than win.\nFly idea Democrat what true. Green positive across fall. Return worker accept deep gun admit. Behavior chance gun until meet TV.",
+        "bio": "Onto she enough no where attorney full. Ready ask discuss do painting.\nTell nation chance hair pay range picture. Start trial close third series since your. Lose claim total out."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
