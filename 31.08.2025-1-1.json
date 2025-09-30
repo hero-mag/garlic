@@ -1,0 +1,25 @@
+{
+    "name": "Linda Chan",
+    "age": 13,
+    "address": {
+        "street": "Perez Corners",
+        "city": "Franciscotown",
+        "state": "Michigan",
+        "zip": "88200"
+    },
+    "contact": {
+        "phone": "001-815-493-0132x4201",
+        "servicePhone": "800111408"
+    },
+    "birthday": "2012-05-05",
+    "ip": "184.138.119.79",
+    "foo": "bar",
+    "profile": {
+        "about": "And million get together a. Career of marriage thank husband standard first.\nSense wear body challenge or dark paper. Court interesting whose pressure item rock. Talk look role sound then race.",
+        "bio": "Pay by concern also. Method these people national rich likely past agreement."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}

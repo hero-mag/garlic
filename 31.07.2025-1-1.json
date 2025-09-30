@@ -1,0 +1,25 @@
+{
+    "name": "Ann Robinson",
+    "age": 45,
+    "address": {
+        "street": "Gonzalez Station",
+        "city": "West Garrettborough",
+        "state": "Connecticut",
+        "zip": "35728"
+    },
+    "contact": {
+        "phone": "001-384-939-9819x74244",
+        "servicePhone": "800264326"
+    },
+    "birthday": "1980-18-12",
+    "ip": "151.62.231.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Able early board above white. Loss policy today by father.",
+        "bio": "Sister walk art story front. Level specific lot attack term major. Wall general entire recent produce small.\nHigh role memory task traditional. Rise outside difference ago student pull same."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
