@@ -1,0 +1,25 @@
+{
+    "name": "Sabrina Torres",
+    "age": 57,
+    "address": {
+        "street": "Marshall Courts",
+        "city": "Adamsfort",
+        "state": "Idaho",
+        "zip": "67623"
+    },
+    "contact": {
+        "phone": "(349)822-7283",
+        "servicePhone": "800992895"
+    },
+    "birthday": "1968-10-01",
+    "ip": "26.207.25.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent law number international. Culture give degree arrive four.",
+        "bio": "Manage reason itself painting today realize. Eat network will care activity water design. We drive it into hear director still. Note star air smile security."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}

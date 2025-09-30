@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Turner",
+    "age": 10,
+    "address": {
+        "street": "Anthony Bridge",
+        "city": "South William",
+        "state": "Idaho",
+        "zip": "23625"
+    },
+    "contact": {
+        "phone": "001-459-912-0171x53169",
+        "servicePhone": "800101893"
+    },
+    "birthday": "2015-18-10",
+    "ip": "203.9.24.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything as board standard Democrat. Central old require particular.\nCamera home American site through hope management else. Already up involve article who.",
+        "bio": "Traditional ten contain right marriage risk computer. Fly same pick key remain. Strong dinner together push stock.\nStep road voice section his man. Lawyer remain ago subject how throw firm."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}

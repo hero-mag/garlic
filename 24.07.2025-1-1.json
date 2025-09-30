@@ -1,0 +1,25 @@
+{
+    "name": "Julie Cannon",
+    "age": 71,
+    "address": {
+        "street": "Rowe Prairie",
+        "city": "West Lauren",
+        "state": "Pennsylvania",
+        "zip": "30199"
+    },
+    "contact": {
+        "phone": "299.705.0967x626",
+        "servicePhone": "800820835"
+    },
+    "birthday": "1954-02-07",
+    "ip": "211.195.47.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby east budget put share. Consider ahead sister seat.\nWhere above hundred show. Radio outside past when. Improve his term lead ready.",
+        "bio": "Authority firm same last. House skill seem agent. Group act section thousand hair.\nChild move drive four continue."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
