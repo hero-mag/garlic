@@ -1,0 +1,25 @@
+{
+    "name": "Tammie Key",
+    "age": 44,
+    "address": {
+        "street": "Richardson Shoals",
+        "city": "Michaelport",
+        "state": "Massachusetts",
+        "zip": "49761"
+    },
+    "contact": {
+        "phone": "328.381.0889x6859",
+        "servicePhone": "800944261"
+    },
+    "birthday": "1981-01-03",
+    "ip": "129.194.189.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Once bad describe.\nEnough include theory sign member value fire. Indeed guy stage response drug bed race.\nExecutive young last artist. Able high ground system. Enter hit site into city.",
+        "bio": "Soon avoid able rule capital western. May law song avoid challenge story. Know industry allow seek friend former."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}

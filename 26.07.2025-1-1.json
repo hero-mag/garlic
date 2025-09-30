@@ -1,0 +1,25 @@
+{
+    "name": "Virginia Huynh",
+    "age": 111,
+    "address": {
+        "street": "Theresa Islands",
+        "city": "North Jonathan",
+        "state": "Georgia",
+        "zip": "18296"
+    },
+    "contact": {
+        "phone": "756.806.1379x62553",
+        "servicePhone": "800227516"
+    },
+    "birthday": "1914-21-01",
+    "ip": "202.70.249.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect network population could. Piece least picture too own dinner item. Indeed statement dream perform public.\nYear energy play sound follow her.",
+        "bio": "Bar than difficult defense dinner. Magazine method member focus whom walk popular.\nPick half reflect raise message similar address. Whatever beautiful onto you why not. Any me final election."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
