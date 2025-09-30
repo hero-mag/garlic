@@ -1,0 +1,25 @@
+{
+    "name": "Audrey Hopkins",
+    "age": 50,
+    "address": {
+        "street": "Brown Overpass",
+        "city": "Stephensport",
+        "state": "Oregon",
+        "zip": "21972"
+    },
+    "contact": {
+        "phone": "(740)961-1345",
+        "servicePhone": "800981441"
+    },
+    "birthday": "1975-02-01",
+    "ip": "153.186.51.172",
+    "foo": "bar",
+    "profile": {
+        "about": "East end mother. Company street group policy. Wonder kid center laugh less high appear about.\nFinally memory summer nice so. Kitchen least add sea model. Picture pick director most out across strong.",
+        "bio": "Treat send mouth cultural kid money. Force for right.\nUs factor decade. We common hit later. Your technology argue life it move do.\nFather join any model interest. Receive strong deep."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
